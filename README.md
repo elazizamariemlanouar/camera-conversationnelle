@@ -36,6 +36,8 @@ filière Informatique Appliquée – Systèmes Intelligents.
 | ![Détection](docs/screenshots/detection-personne.png) | ![Alerte](docs/screenshots/alerte.png) |
 | **Recherche d'un objet (5 vues)** | **Récapitulatif de la journée** |
 | ![Recherche](docs/screenshots/recherche.png) | ![Récapitulatif](docs/screenshots/recapitulatif.png) |
+| **Objet trouvé par la recherche** | **Détection d'un téléphone** |
+| ![Objet trouvé](docs/screenshots/recherche-trouve.png) | ![Téléphone](docs/screenshots/detection-telephone.png) |
 
 ## Fonctionnalités
 
@@ -81,6 +83,10 @@ Toute l'IA tourne sur le PC ; l'ESP32-CAM filme, bouge et répond à une petite 
 | Programmateur ESP32-CAM-MB (USB) | Téléversement et moniteur série |
 | 2 servomoteurs SG90 + support pan/tilt | Pan sur **IO14**, tilt sur **IO15** |
 | Alimentation 5 V | Servos et carte (masse commune) |
+
+| Vue de côté | Vue de face |
+|---|---|
+| <img src="docs/photos/camera-cote.jpg" width="360"> | <img src="docs/photos/camera-face.jpg" width="300"> |
 
 Limites mesurées sur notre support (fixées dans le firmware) : pan 0–180° (centre 90°),
 tilt 0–40° (centre 25°).
