@@ -1,0 +1,9 @@
+streamlit>=1.37
+pillow
+pandas
+requests
+python-dotenv
+ultralytics>=8.3
+google-genai
+openai
+python-telegram-bot>=21
